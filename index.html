@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premier Schools Exhibition | Discover Gurugram's Top 30+ Schools</title>
+  <meta name="description" content="Discover India's top schools at the Premier Schools Exhibition. Connect directly with school heads, compare curricula, and secure on-the-spot admissions.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="container header__container">
+      <a href="index.html" class="logo" aria-label="Premier Schools Exhibition Home">
+        <img src="images/logo_main.jpg" alt="Premier Schools Exhibition" class="logo__img">
+      </a>
+      <nav role="navigation" aria-label="Main Navigation">
+        <a href="blog.html" style="color: white; margin-right: 2rem; font-weight: 600;" class="nav-link">Blogs</a>
+        <a href="#enquire-form" class="btn btn--primary">
+          Register Now
+          <svg class="btn__arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+   <!-- Main Container -->
+  <main id="main-content">
+
+    <!-- Hero Section (Dual-Axis Slider) -->
+    <section id="hero" class="hero" aria-label="Event Introduction Slider">
+      <!-- Background SVG shapes -->
+      <div class="hero__bg-decoration hero__bg-decoration--dots" aria-hidden="true">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+      <svg class="hero__bg-decoration hero__bg-decoration--zigzag" aria-hidden="true" viewBox="0 0 100 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 10 L20 0 L40 10 L60 0 L80 10 L100 0" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+
+      <div class="container hero__container">
+        <div class="hero__info">
+          <div class="hero__title-container">
+            <h2 class="hero__title">
+              Discover Gurugram’s <br><span>Top 30+ Schools</span><br>All in One Place
+            </h2>
+          </div>
+
+          <div class="hero__badges-container">
+            <div class="hero__badges">
+              <div class="hero-badge">
+                <div>
+                  <div class="hero-badge__loc">Apparel House</div>
+                  <div class="hero-badge__loc-sub">Sec 44, Gurugram</div>
+                </div>
+                <div class="hero-badge__date">2-3 August 2025<br>Sat-Sun | 10AM - 6PM</div>
+              </div>
+              <div class="hero-badge">
+                <div>
+                  <div class="hero-badge__loc">Crown Plaza Hotel</div>
+                  <div class="hero-badge__loc-sub">Saket, New Delhi</div>
+                </div>
+                <div class="hero-badge__date">9-10 August 2025<br>Sat-Sun | 10AM - 6PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__gallery" aria-hidden="true">
+          <div class="hero__col hero__col--odd">
+            <div class="hero__img-card"><img src="images/hero_1.jpg" alt="Students corridor walking"></div>
+            <div class="hero__img-card"><img src="images/hero_2.jpg" alt="Science Laboratory children"></div>
+            <div class="hero__img-card"><img src="images/hero_3.jpg" alt="Child soccer sports"></div>
+            <div class="hero__img-card"><img src="images/hero_1.jpg" alt="Students corridor walking"></div>
+            <div class="hero__img-card"><img src="images/hero_2.jpg" alt="Science Laboratory children"></div>
+            <div class="hero__img-card"><img src="images/hero_3.jpg" alt="Child soccer sports"></div>
+          </div>
+          <div class="hero__col hero__col--even">
+            <div class="hero__img-card"><img src="images/hero_2.jpg" alt="Science Laboratory children"></div>
+            <div class="hero__img-card"><img src="images/hero_3.jpg" alt="Child soccer sports"></div>
+            <div class="hero__img-card"><img src="images/hero_1.jpg" alt="Students corridor walking"></div>
+            <div class="hero__img-card"><img src="images/hero_2.jpg" alt="Science Laboratory children"></div>
+            <div class="hero__img-card"><img src="images/hero_3.jpg" alt="Child soccer sports"></div>
+            <div class="hero__img-card"><img src="images/hero_1.jpg" alt="Students corridor walking"></div>
+          </div>
+          <div class="hero__col hero__col--odd">
+            <div class="hero__img-card"><img src="images/hero_3.jpg" alt="Child soccer sports"></div>
+            <div class="hero__img-card"><img src="images/hero_1.jpg" alt="Students corridor walking"></div>
+            <div class="hero__img-card"><img src="images/hero_2.jpg" alt="Science Laboratory children"></div>
+            <div class="hero__img-card"><img src="images/hero_3.jpg" alt="Child soccer sports"></div>
+            <div class="hero__img-card"><img src="images/hero_1.jpg" alt="Students corridor walking"></div>
+            <div class="hero__img-card"><img src="images/hero_2.jpg" alt="Science Laboratory children"></div>
+          </div>
+        </div>
+
+        <!-- Hero Form -->
+        <div class="hero__form-wrapper" id="enquire-form">
+          <h3 class="hero__form-title">Enquire Now</h3>
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="parent-name" class="sr-only">Parent's Name</label>
+              <input type="text" id="parent-name" class="form-input" placeholder="Parent's Name" required>
+            </div>
+            <div class="form-group">
+              <label for="phone-number" class="sr-only">Phone Number</label>
+              <input type="tel" id="phone-number" class="form-input" placeholder="Phone number" required>
+            </div>
+            <div class="form-group">
+              <label for="grade-select" class="sr-only">Which grade are you looking for?</label>
+              <select id="grade-select" class="form-input" required style="cursor: pointer;">
+                <option value="" disabled selected style="color: var(--color-gray-600)">Which grade are you looking for?</option>
+                <option value="preschool" style="color: #000">Pre-School / Nursery</option>
+                <option value="primary" style="color: #000">Primary (Grade 1-5)</option>
+                <option value="middle" style="color: #000">Middle School (Grade 6-8)</option>
+                <option value="high" style="color: #000">High School (Grade 9-12)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--accent btn--submit">
+              Submit
+              <svg class="btn__arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Exhibition Achievements and Statistics">
+      <div class="container">
+        <div class="stats__container">
+          <!-- Stat 1 -->
+          <div class="stat-item">
+            <svg class="stat-item__wreath" fill="none" stroke="currentColor" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <!-- Left branch -->
+              <path d="M35,65 C25,55 25,35 35,25" stroke-width="4" stroke-linecap="round"/>
+              <path d="M35,25 L32,28" stroke-width="3"/><path d="M31,35 L26,33" stroke-width="3"/><path d="M29,45 L24,45" stroke-width="3"/><path d="M31,55 L26,57" stroke-width="3"/>
+              <!-- Right branch -->
+              <path d="M65,65 C75,55 75,35 65,25" stroke-width="4" stroke-linecap="round"/>
+              <path d="M65,25 L68,28" stroke-width="3"/><path d="M69,35 L74,33" stroke-width="3"/><path d="M71,45 L76,45" stroke-width="3"/><path d="M69,55 L74,57" stroke-width="3"/>
+            </svg>
+            <div class="stat-item__number">1 Million+</div>
+            <div class="stat-item__label">Trusted by Parents</div>
+          </div>
+
+          <div class="stat-item">
+            <svg class="stat-item__wreath" fill="none" stroke="currentColor" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <path d="M35,65 C25,55 25,35 35,25" stroke-width="4" stroke-linecap="round"/>
+              <path d="M35,25 L32,28" stroke-width="3"/><path d="M31,35 L26,33" stroke-width="3"/><path d="M29,45 L24,45" stroke-width="3"/><path d="M31,55 L26,57" stroke-width="3"/>
+              <path d="M65,65 C75,55 75,35 65,25" stroke-width="4" stroke-linecap="round"/>
+              <path d="M65,25 L68,28" stroke-width="3"/><path d="M69,35 L74,33" stroke-width="3"/><path d="M71,45 L76,45" stroke-width="3"/><path d="M69,55 L74,57" stroke-width="3"/>
+            </svg>
+            <div class="stat-item__number">22+ Years</div>
+            <div class="stat-item__label">Of Exhibition Legacy</div>
+          </div>
+
+          <div class="stat-item">
+            <svg class="stat-item__wreath" fill="none" stroke="currentColor" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <path d="M35,65 C25,55 25,35 35,25" stroke-width="4" stroke-linecap="round"/>
+              <path d="M35,25 L32,28" stroke-width="3"/><path d="M31,35 L26,33" stroke-width="3"/><path d="M29,45 L24,45" stroke-width="3"/><path d="M31,55 L26,57" stroke-width="3"/>
+              <path d="M65,65 C75,55 75,35 65,25" stroke-width="4" stroke-linecap="round"/>
+              <path d="M65,25 L68,28" stroke-width="3"/><path d="M69,35 L74,33" stroke-width="3"/><path d="M71,45 L76,45" stroke-width="3"/><path d="M69,55 L74,57" stroke-width="3"/>
+            </svg>
+            <div class="stat-item__number">500+</div>
+            <div class="stat-item__label">Participating Schools</div>
+          </div>
+
+          <div class="stat-item">
+            <svg class="stat-item__wreath" fill="none" stroke="currentColor" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <path d="M35,65 C25,55 25,35 35,25" stroke-width="4" stroke-linecap="round"/>
+              <path d="M35,25 L32,28" stroke-width="3"/><path d="M31,35 L26,33" stroke-width="3"/><path d="M29,45 L24,45" stroke-width="3"/><path d="M31,55 L26,57" stroke-width="3"/>
+              <path d="M65,65 C75,55 75,35 65,25" stroke-width="4" stroke-linecap="round"/>
+              <path d="M65,25 L68,28" stroke-width="3"/><path d="M69,35 L74,33" stroke-width="3"/><path d="M71,45 L76,45" stroke-width="3"/><path d="M69,55 L74,57" stroke-width="3"/>
+            </svg>
+            <div class="stat-item__number">17 Cities</div>
+            <div class="stat-item__label">Across The Globe</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Participating Schools -->
+    <section class="ticker" aria-label="Participating School Brands Ticker">
+      <div class="container">
+        <h3 class="ticker__title">Participating Schools</h3>
+      </div>
+      <div class="ticker__container">
+        <div class="ticker__row">
+          <div class="ticker__track" role="marquee">
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <circle cx="35" cy="30" r="18" fill="#1E3A8A"/>
+                <path d="M30,38 L30,22 L40,30 Z" fill="#F59E0B"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">SHREWSBURY</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <path d="M22,20 L35,12 L48,20 L48,40 L35,48 L22,40 Z" fill="#EF4444"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">HARROW SCHOOL</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <path d="M35,14 L48,28 L35,42 L22,28 Z" fill="#10B981"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">WOODSTOCK</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <circle cx="35" cy="30" r="16" stroke="#4F46E5" stroke-width="4"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">TISB ACADEMY</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <polygon points="35,15 50,45 20,45" fill="#F59E0B"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">AGA KHAN</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><circle cx="35" cy="30" r="18" fill="#1E3A8A"/><path d="M30,38 L30,22 L40,30 Z" fill="#F59E0B"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">SHREWSBURY</text></svg></div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><path d="M22,20 L35,12 L48,20 L48,40 L35,48 L22,40 Z" fill="#EF4444"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">HARROW SCHOOL</text></svg></div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><path d="M35,14 L48,28 L35,42 L22,28 Z" fill="#10B981"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">WOODSTOCK</text></svg></div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><circle cx="35" cy="30" r="16" stroke="#4F46E5" stroke-width="4"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">TISB ACADEMY</text></svg></div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><polygon points="35,15 50,45 20,45" fill="#F59E0B"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">AGA KHAN</text></svg></div>
+          </div>
+        </div>
+        <div class="ticker__row">
+          <div class="ticker__track ticker__track--reverse" role="marquee">
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <polygon points="35,15 50,45 20,45" fill="#F59E0B"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">AGA KHAN</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <circle cx="35" cy="30" r="16" stroke="#4F46E5" stroke-width="4"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">TISB ACADEMY</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <path d="M35,14 L48,28 L35,42 L22,28 Z" fill="#10B981"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">WOODSTOCK</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <path d="M22,20 L35,12 L48,20 L48,40 L35,48 L22,40 Z" fill="#EF4444"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">HARROW SCHOOL</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0">
+              <svg viewBox="0 0 200 60" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="60" rx="6" fill="#F8FAFC"/>
+                <circle cx="35" cy="30" r="18" fill="#1E3A8A"/>
+                <path d="M30,38 L30,22 L40,30 Z" fill="#F59E0B"/>
+                <text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">SHREWSBURY</text>
+              </svg>
+            </div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><polygon points="35,15 50,45 20,45" fill="#F59E0B"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">AGA KHAN</text></svg></div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><circle cx="35" cy="30" r="16" stroke="#4F46E5" stroke-width="4"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">TISB ACADEMY</text></svg></div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><path d="M35,14 L48,28 L35,42 L22,28 Z" fill="#10B981"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">WOODSTOCK</text></svg></div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><path d="M22,20 L35,12 L48,20 L48,40 L35,48 L22,40 Z" fill="#EF4444"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">HARROW SCHOOL</text></svg></div>
+            <div class="logo-card" tabindex="0"><svg viewBox="0 0 200 60" width="160" fill="none"><rect width="200" height="60" rx="6" fill="#F8FAFC"/><circle cx="35" cy="30" r="18" fill="#1E3A8A"/><path d="M30,38 L30,22 L40,30 Z" fill="#F59E0B"/><text x="65" y="36" font-family="Outfit" font-size="13" font-weight="700" fill="#1E293B">SHREWSBURY</text></svg></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light-bg" aria-labelledby="choose-school-title">
+      <div class="container">
+        <h2 id="choose-school-title" class="section-title">Choose the School That Fits You Best</h2>
+        <p class="section-subtitle">Exhibiting school categories curated for your specific child's educational pathway and pedagogy requirements.</p>
+
+        <!-- Desktop card grid -->
+        <div class="schools__grid">
+          <div class="school-card" tabindex="0">
+            <img class="school-card__img" src="images/hero_1.jpg" alt="Toddlers playing inside pre-school classroom">
+            <div class="school-card__overlay">
+              <h3 class="school-card__title">Pre-Schools &amp; Early Learning Centres</h3>
+              <p class="school-card__desc">Nurturing foundational skills for toddlers and pre-primary children with play-way models.</p>
+            </div>
+          </div>
+          <div class="school-card" tabindex="0">
+            <img class="school-card__img" src="images/hero_2.jpg" alt="Student showing a thumbs up in school uniform">
+            <div class="school-card__overlay">
+              <h3 class="school-card__title">K-12 CBSE Day Schools</h3>
+              <p class="school-card__desc">Reputed schools offering complete schooling pathways from Kindergarten to Grade 12.</p>
+            </div>
+          </div>
+          <div class="school-card" tabindex="0">
+            <img class="school-card__img" src="images/hero_3.jpg" alt="Students conducting chemical test under microscopes">
+            <div class="school-card__overlay">
+              <h3 class="school-card__title">Heritage to New-Age Schools</h3>
+              <p class="school-card__desc">Time-tested traditional schools to innovative tech-enabled, future-ready classrooms.</p>
+            </div>
+          </div>
+          <div class="school-card" tabindex="0">
+            <img class="school-card__img" src="images/parent_child.jpg" alt="Students discussing over a book in school library">
+            <div class="school-card__overlay">
+              <h3 class="school-card__title">International Curriculum Schools</h3>
+              <p class="school-card__desc">Offering IB, Cambridge, Finnish and other global curricula for international university preparation.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="schools__slider-container" aria-label="School categories slider">
+          <div class="schools__slider-track">
+            <div class="schools__slider-slide">
+              <div class="school-card" tabindex="0">
+                <img class="school-card__img" src="images/hero_1.jpg" alt="Toddlers in classroom">
+                <div class="school-card__overlay">
+                  <h3 class="school-card__title">Pre-Schools &amp; Early Learning</h3>
+                  <p class="school-card__desc">Nurturing foundational skills for toddlers and pre-primary children.</p>
+                </div>
+              </div>
+            </div>
+            <div class="schools__slider-slide">
+              <div class="school-card" tabindex="0">
+                <img class="school-card__img" src="images/hero_2.jpg" alt="Student thumbs up">
+                <div class="school-card__overlay">
+                  <h3 class="school-card__title">K-12 CBSE Day Schools</h3>
+                  <p class="school-card__desc">Reputed schools offering complete schooling from Kindergarten to Grade 12.</p>
+                </div>
+              </div>
+            </div>
+            <div class="schools__slider-slide">
+              <div class="school-card" tabindex="0">
+                <img class="school-card__img" src="images/hero_3.jpg" alt="Microscope chemistry lab">
+                <div class="school-card__overlay">
+                  <h3 class="school-card__title">Heritage to New-Age Schools</h3>
+                  <p class="school-card__desc">Time-tested schools to innovative pedagogy, tech enabled, future-ready schools.</p>
+                </div>
+              </div>
+            </div>
+            <div class="schools__slider-slide">
+              <div class="school-card" tabindex="0">
+                <img class="school-card__img" src="images/parent_child.jpg" alt="International school students">
+                <div class="school-card__overlay">
+                  <h3 class="school-card__title">International Curriculum Schools</h3>
+                  <p class="school-card__desc">Offering IB, Cambridge, Finnish and other global curricula with a global learning environment.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" aria-label="Pre-scheduling Invitation Banner">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-banner__content">
+            <span class="promo-banner__subtitle">Exciting Opportunities for Parents!</span>
+            <h2 class="promo-banner__title">Pre-schedule Your School Appointments</h2>
+            <p class="promo-banner__desc">Avoid long queues and busy corridors. Secure dedicated consultation slots with school principals and admissions experts during the exhibition.</p>
+            <a href="#enquire-form" class="btn btn--purple">
+              Pre-Schedule Now
+              <svg class="btn__arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+          </div>
+          <div class="promo-banner__image-wrapper">
+            <img class="promo-banner__img" src="images/parent_child.jpg" alt="Parent and kid talking with admissions officer at table">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exhibition Section Slider -->
+    <section class="section section--light-bg" aria-labelledby="exhibition-title">
+      <div class="container">
+        <h2 id="exhibition-title" class="section-title">What Makes This Exhibition a Must-Visit</h2>
+        <p class="section-subtitle">Key highlights that make the Premier Schools Exhibition a vital milestone in your child's academic journey.</p>
+
+        <div class="exhibition__slider" id="exhib-slider">
+          <div class="exhibition__track">
+            <div class="exhibition-card" id="ec-1">
+              <div class="exhibition-card__icon-box">
+                <svg class="exhibition-card__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                </svg>
+              </div>
+              <h3 class="exhibition-card__title">Interact Directly with School Heads</h3>
+              <p class="exhibition-card__desc">Get clear, detailed answers straight from school directors, board trustees, and principals regarding admissions criteria.</p>
+            </div>
+            <div class="exhibition-card" id="ec-2">
+              <div class="exhibition-card__icon-box">
+                <svg class="exhibition-card__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path>
+                </svg>
+              </div>
+              <h3 class="exhibition-card__title">Compare Curricula &amp; Pedagogy</h3>
+              <p class="exhibition-card__desc">Understand core academic differences between CBSE, ICSE, IB Diploma, Cambridge A-levels, and Montessori frameworks.</p>
+            </div>
+            <div class="exhibition-card" id="ec-3">
+              <div class="exhibition-card__icon-box">
+                <svg class="exhibition-card__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </div>
+              <h3 class="exhibition-card__title">Exclusive Fee Details &amp; Offers</h3>
+              <p class="exhibition-card__desc">Access transparent, official fee brochures and take advantage of waiver schemes offered exclusively to attendees.</p>
+            </div>
+            <div class="exhibition-card" id="ec-4">
+              <div class="exhibition-card__icon-box">
+                <svg class="exhibition-card__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                </svg>
+              </div>
+              <h3 class="exhibition-card__title">Explore Campus Amenities</h3>
+              <p class="exhibition-card__desc">Preview high-resolution infrastructure footage, laboratories, hostels, co-curricular sports complex plans, and campus culture.</p>
+            </div>
+            <div class="exhibition-card" id="ec-5">
+              <div class="exhibition-card__icon-box">
+                <svg class="exhibition-card__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </div>
+              <h3 class="exhibition-card__title">On-the-spot Admission Counselling</h3>
+              <p class="exhibition-card__desc">Get expert counselling to assess your child's aptitude and navigate immediate application steps on-site.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="exhibition__controls">
+          <a href="#ec-1" class="exhibition__arrow" aria-label="Go to first slide">
+            <svg class="exhibition__arrow-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path>
+            </svg>
+          </a>
+          <a href="#ec-4" class="exhibition__arrow" aria-label="Go to next slides">
+            <svg class="exhibition__arrow-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Event Video Banner Section -->
+    <section class="section" aria-label="Exhibition Showcase Video Banner">
+      <div class="container">
+        <a href="#video-modal" class="video-promo" aria-label="Play Premier Schools Exhibition Highlights Video">
+          <img class="video-promo__img" src="images/parent_child.jpg" alt="Parents attending the Premier Schools Exhibition desk stalls">
+          <div class="video-promo__overlay">
+            <div class="video-promo__play-btn">
+              <svg class="video-promo__play-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <h3 class="video-promo__title">Play Event Video</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section--light-bg" aria-labelledby="gallery-title" style="overflow: hidden;">
+      <div class="container">
+        <h2 id="gallery-title" class="section-title">Gallery</h2>
+        <p class="section-subtitle">Visual highlights of parents, counselors, school heads, and activities from previous Premier Schools Exhibitions.</p>
+      </div>
+      <div class="gallery__clip-container">
+        <div class="gallery__container" role="region" aria-label="Photo carousel track">
+          <div class="gallery__track">
+            <div class="gallery__img-box"><img src="images/hero_1.jpg" alt="Exhibition visitor parents conversing"></div>
+            <div class="gallery__img-box"><img src="images/hero_2.jpg" alt="Active student counseling desk"></div>
+            <div class="gallery__img-box"><img src="images/hero_3.jpg" alt="Audience parents smiling listing"></div>
+            <div class="gallery__img-box"><img src="images/parent_child.jpg" alt="Principal describing campus map layout"></div>
+            <div class="gallery__img-box"><img src="images/hero_1.jpg" alt="Exhibition entrance display signs"></div>
+            <div class="gallery__img-box"><img src="images/hero_2.jpg" alt="Students exploring boarding brochure pages"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Video Modal -->
+  <div id="video-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <a href="#" class="modal__backdrop" aria-label="Close modal"></a>
+    <div class="modal__content">
+      <h3 id="modal-title" class="sr-only">Exhibition Event Video Modal</h3>
+      <a href="#" class="modal__close" aria-label="Close video player modal">&times;</a>
+      <div class="modal__video-wrapper">
+        <iframe id="modal-iframe" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <div class="logo" style="margin-bottom: 0.5rem;">
+          <img src="images/logo_main.jpg" alt="Premier Schools Exhibition" class="logo__img logo__img--footer">
+        </div>
+        <p class="footer__logo-desc">Connecting forward-thinking families with India’s leading educational institutions for over two decades.</p>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Corporate Office</h4>
+        <div class="footer__contact-item">
+          <svg class="footer__contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          <div>Suite B-5, Ballygunge Park Tower,<br>67B Ballygunge Circular Road,<br>Kolkata - 700019</div>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Ahmedabad Office</h4>
+        <div class="footer__contact-item">
+          <svg class="footer__contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          <div>12/AA, Swastik Chambers, Near CU<br>Shah College, Ashram Road,<br>Ahmedabad - 380009</div>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Call Us On</h4>
+        <div class="footer__contact-item">
+          <svg class="footer__contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+          <div>9674805912<br>9674585012</div>
+        </div>
+        <h4 class="footer__title" style="margin-top: 0.5rem;">Follow us on</h4>
+        <div class="footer__socials">
+          <a class="footer__social-link" href="#" aria-label="Facebook"><svg class="footer__social-icon" viewBox="0 0 24 24"><path d="M9 8H7v3h2v9h3v-9h3l.5-3H12V6c0-.88.39-1 1-1h2V2h-3c-2.5 0-4 1.5-4 4v2z"/></svg></a>
+          <a class="footer__social-link" href="#" aria-label="Twitter"><svg class="footer__social-icon" viewBox="0 0 24 24"><path d="M24 4.56v.03c-.88.39-1.83.65-2.83.77 1.02-.61 1.8-1.57 2.17-2.72-.95.56-2 .97-3.13 1.2a4.93 4.93 0 00-7.25 4.48c0 .38.04.76.12 1.12-4.1-.2-7.73-2.17-10.16-5.15-.42.72-.66 1.56-.66 2.47 0 1.7.87 3.2 2.19 4.08-.8-.02-1.56-.25-2.22-.61v.06c0 2.38 1.69 4.36 3.94 4.81-.41.11-.85.17-1.3.17-.32 0-.63-.03-.94-.09.62 1.95 2.44 3.37 4.59 3.41-1.68 1.31-3.8 2.09-6.1 2.09-.4 0-.79-.02-1.18-.07 2.18 1.4 4.77 2.21 7.55 2.21 9.05 0 14-7.5 14-14 0-.21 0-.43-.02-.64A10 10 0 0024 4.56z"/></svg></a>
+          <a class="footer__social-link" href="#" aria-label="Instagram"><svg class="footer__social-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer__divider">
+    <div class="container footer__bottom">
+      <div>&copy; 2026 Premier Schools Exhibition. All rights reserved.</div>
+      <div class="footer__links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
